@@ -1,0 +1,225 @@
+{
+ "id": "wien-1683",
+ "title": "Wien 1683: Der größte Reiterangriff der Geschichte",
+ "status": "draft",
+ "category": "Kriege & Schlachten",
+ "topic": "Die Schlacht am Kahlenberg 1683",
+ "description": "Tausende Reiter mit Flügeln auf dem Rücken stürmen den Berg hinab. #darkhistory #geschichte #wien #husaren #1683",
+ "hashtags": [
+  "darkhistory",
+  "geschichte",
+  "wien",
+  "husaren",
+  "osmanen"
+ ],
+ "sources": [
+  "Wikipedia: Battle of Vienna (12. September 1683, „largest known cavalry charge in history“, rund 18.000 Reiter)",
+  "German History in Documents: The Battle of Kahlenberg, 12. September 1683",
+  "HistoryNet: Hallowed Ground – Kahlenberg, Vienna",
+  "Wikipedia: Kara Mustafa Pascha (Hinrichtung durch Erdrosseln in Belgrad, 25. Dezember 1683)"
+ ],
+ "voice": {
+  "engine": "chatterbox",
+  "reference": "piper:de_DE-thorsten-high",
+  "exaggeration": 0.7,
+  "cfgWeight": 0.5,
+  "effect": "epic",
+  "speed": 1.3,
+  "pauses": "none",
+  "seed": 1683
+ },
+ "music": {
+  "seed": 1683,
+  "key": "d"
+ },
+ "pronunciations": {
+  "18.000": "achtzehntausend",
+  "Sobieski": "Sobjeski"
+ },
+ "scenes": [
+  {
+   "narration": "Tausende Reiter mit Flügeln auf dem Rücken stürmen einen Berg hinab.",
+   "visual": {
+    "type": "closeup",
+    "mood": "sunset",
+    "hook": {
+     "top": "DER GRÖSSTE",
+     "main": "ANGRIFF"
+    },
+    "characters": [
+     {
+      "kind": "king"
+     }
+    ],
+    "flags": [
+     "#c8102e",
+     "#f2f2f2"
+    ]
+   },
+   "emphasis": [
+    "Flügeln"
+   ]
+  },
+  {
+   "narration": "Wien, 1683. Ein riesiges osmanisches Heer belagert die Stadt.",
+   "visual": {
+    "type": "castle",
+    "mood": "fire",
+    "fire": true,
+    "characters": [
+     {
+      "kind": "sultan",
+      "action": "march",
+      "x": 0.1,
+      "travel": 0.3
+     },
+     {
+      "kind": "sultan",
+      "action": "march",
+      "x": 0.0,
+      "travel": 0.3,
+      "scale": 0.85
+     }
+    ]
+   },
+   "emphasis": [
+    "belagert"
+   ]
+  },
+  {
+   "narration": "Zwei Monate graben sie Tunnel und sprengen die Mauern.",
+   "visual": {
+    "type": "castle",
+    "mood": "blood",
+    "fire": true,
+    "camera": "punchIn"
+   },
+   "emphasis": [
+    "sprengen"
+   ]
+  },
+  {
+   "narration": "Die Stadt steht kurz vor dem Fall.",
+   "visual": {
+    "type": "closeup",
+    "mood": "dusk",
+    "characters": [
+     {
+      "kind": "sultan",
+      "facing": "left"
+     }
+    ],
+    "flags": [
+     "#c8102e"
+    ]
+   },
+   "emphasis": [
+    "Fall"
+   ]
+  },
+  {
+   "narration": "Da erscheint am Kahlenberg der polnische König Jan Sobieski.",
+   "visual": {
+    "type": "closeup",
+    "mood": "sunset",
+    "characters": [
+     {
+      "kind": "king",
+      "facing": "left"
+     }
+    ],
+    "flags": [
+     "#c8102e",
+     "#f2f2f2"
+    ]
+   },
+   "emphasis": [
+    "Sobieski"
+   ]
+  },
+  {
+   "narration": "Rund 18.000 Reiter donnern gleichzeitig den Hang hinunter.",
+   "visual": {
+    "type": "battle",
+    "mood": "sunset",
+    "camera": "punchIn",
+    "characters": [
+     {
+      "kind": "knight"
+     },
+     {
+      "kind": "sultan"
+     }
+    ]
+   },
+   "emphasis": [
+    "18.000"
+   ]
+  },
+  {
+   "narration": "Vorneweg die geflügelten Husaren.",
+   "visual": {
+    "type": "battle",
+    "mood": "dusk",
+    "characters": [
+     {
+      "kind": "knight"
+     },
+     {
+      "kind": "sultan"
+     }
+    ]
+   },
+   "emphasis": [
+    "Husaren"
+   ]
+  },
+  {
+   "narration": "Es gilt als der größte Reiterangriff der Geschichte.",
+   "visual": {
+    "type": "document",
+    "text": "18.000",
+    "subtext": "Reiter – größter bekannter Reiterangriff",
+    "mood": "gold"
+   },
+   "emphasis": [
+    "größte"
+   ]
+  },
+  {
+   "narration": "Das osmanische Heer bricht zusammen. Ihr Feldherr wird später auf Befehl des Sultans erdrosselt.",
+   "visual": {
+    "type": "closeup",
+    "mood": "blood",
+    "characters": [
+     {
+      "kind": "sultan",
+      "facing": "left"
+     }
+    ]
+   },
+   "emphasis": [
+    "erdrosselt"
+   ]
+  },
+  {
+   "narration": "Besiegt von Reitern mit Flügeln auf dem Rücken.",
+   "visual": {
+    "type": "closeup",
+    "mood": "sunset",
+    "characters": [
+     {
+      "kind": "king"
+     }
+    ],
+    "flags": [
+     "#c8102e",
+     "#f2f2f2"
+    ]
+   },
+   "emphasis": [
+    "Flügeln"
+   ]
+  }
+ ]
+}

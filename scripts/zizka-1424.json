@@ -1,0 +1,217 @@
+{
+ "id": "zizka-1424",
+ "title": "Jan Žižka: Blind und unbesiegt",
+ "status": "draft",
+ "category": "Vergessene Personen",
+ "topic": "Jan Žižka und die Hussitenkriege",
+ "description": "Ein blinder General, der angeblich nie eine Schlacht verlor. #darkhistory #geschichte #hussiten #zizka",
+ "hashtags": [
+  "darkhistory",
+  "geschichte",
+  "hussiten",
+  "zizka",
+  "mittelalter"
+ ],
+ "sources": [
+  "World History Encyclopedia: Jan Žižka (Erblindung 1421, Wagenburg, Tod 1424)",
+  "Encyclopaedia Britannica: Jan Žižka",
+  "War History Online: Jan Žižka – The Blind and Undefeated General of the Hussite Wars",
+  "Today I Found Out: Jan Žižka – Haut als Trommel (Legende, unbelegt)"
+ ],
+ "voice": {
+  "engine": "chatterbox",
+  "reference": "piper:de_DE-thorsten-high",
+  "exaggeration": 0.7,
+  "cfgWeight": 0.5,
+  "effect": "epic",
+  "speed": 1.3,
+  "pauses": "none",
+  "seed": 1424
+ },
+ "music": {
+  "seed": 1424,
+  "key": "e"
+ },
+ "pronunciations": {
+  "Žižka": "Schischka"
+ },
+ "scenes": [
+  {
+   "narration": "Ein blinder General, der angeblich nie eine Schlacht verlor.",
+   "visual": {
+    "type": "closeup",
+    "mood": "sunset",
+    "hook": {
+     "top": "BLIND UND",
+     "main": "UNBESIEGT"
+    },
+    "characters": [
+     {
+      "kind": "soldier"
+     }
+    ],
+    "flags": [
+     "#c8102e"
+    ]
+   },
+   "emphasis": [
+    "blinder"
+   ]
+  },
+  {
+   "narration": "Jan Žižka verliert schon als junger Mann ein Auge.",
+   "visual": {
+    "type": "closeup",
+    "mood": "dusk",
+    "characters": [
+     {
+      "kind": "soldier",
+      "facing": "left"
+     }
+    ]
+   },
+   "emphasis": [
+    "Auge"
+   ]
+  },
+  {
+   "narration": "1419 erhebt sich Böhmen gegen Kaiser und Kirche.",
+   "visual": {
+    "type": "village",
+    "mood": "fire",
+    "fire": true,
+    "characters": [
+     {
+      "kind": "peasant",
+      "action": "raiseArm",
+      "x": 0.35
+     },
+     {
+      "kind": "peasant",
+      "action": "raiseArm",
+      "x": 0.65,
+      "facing": "left"
+     }
+    ]
+   },
+   "emphasis": [
+    "erhebt"
+   ]
+  },
+  {
+   "narration": "Žižka führt Bauern gegen gepanzerte Ritter.",
+   "visual": {
+    "type": "battle",
+    "mood": "sunset",
+    "characters": [
+     {
+      "kind": "peasant"
+     },
+     {
+      "kind": "knight"
+     }
+    ]
+   },
+   "emphasis": [
+    "Bauern",
+    "Ritter"
+   ]
+  },
+  {
+   "narration": "Sein Trick: Kriegswagen, zu einer rollenden Festung verkettet.",
+   "visual": {
+    "type": "document",
+    "text": "WAGENBURG",
+    "subtext": "Kriegswagen mit Kanonen",
+    "mood": "gold"
+   },
+   "emphasis": [
+    "Festung"
+   ]
+  },
+  {
+   "narration": "Dahinter Bauern mit Dreschflegeln und frühen Feuerwaffen.",
+   "visual": {
+    "type": "battle",
+    "mood": "dusk",
+    "camera": "punchIn",
+    "characters": [
+     {
+      "kind": "peasant"
+     },
+     {
+      "kind": "knight"
+     }
+    ]
+   },
+   "emphasis": [
+    "Feuerwaffen"
+   ]
+  },
+  {
+   "narration": "1421 trifft ihn ein Pfeil ins andere Auge. Er ist völlig blind.",
+   "visual": {
+    "type": "closeup",
+    "mood": "night",
+    "characters": [
+     {
+      "kind": "soldier",
+      "facing": "left"
+     }
+    ]
+   },
+   "emphasis": [
+    "blind"
+   ]
+  },
+  {
+   "narration": "Trotzdem führt er seine Armee weiter von Sieg zu Sieg.",
+   "visual": {
+    "type": "battle",
+    "mood": "sunset",
+    "characters": [
+     {
+      "kind": "peasant"
+     },
+     {
+      "kind": "knight"
+     }
+    ]
+   },
+   "emphasis": [
+    "Sieg"
+   ]
+  },
+  {
+   "narration": "1424 stirbt er, vermutlich an der Pest.",
+   "visual": {
+    "type": "village",
+    "mood": "fog",
+    "characters": [
+     {
+      "kind": "plagueDoctor",
+      "action": "walk",
+      "x": 0.3,
+      "travel": 0.2
+     }
+    ]
+   },
+   "emphasis": [
+    "Pest"
+   ]
+  },
+  {
+   "narration": "Laut Legende sollte aus seiner Haut eine Kriegstrommel werden. Damit der blinde General nie aufhört zu siegen.",
+   "visual": {
+    "type": "document",
+    "text": "TROMMEL",
+    "subtext": "aus seiner Haut – laut Legende",
+    "mood": "blood"
+   },
+   "emphasis": [
+    "Haut",
+    "siegen"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,243 @@
+{
+ "id": "thermopylen-480",
+ "title": "Thermopylen: Nur 300?",
+ "status": "draft",
+ "category": "Kriege & Schlachten",
+ "topic": "Die Schlacht bei den Thermopylen 480 v. Chr.",
+ "description": "300 Spartaner gegen das größte Heer der Welt. Doch das ist nur die halbe Wahrheit. #darkhistory #geschichte #sparta #300",
+ "hashtags": [
+  "darkhistory",
+  "geschichte",
+  "sparta",
+  "leonidas",
+  "antike"
+ ],
+ "sources": [
+  "Herodot, Historien VII 201–233 (Heeresstärken, Ephialtes, Dienekes)",
+  "Livius.org: Thermopylae (480 BCE) und Herodot-Übersetzung",
+  "Encyclopaedia Britannica: Battle of Thermopylae",
+  "National Geographic: Betrayal crushed Sparta's last stand at Thermopylae",
+  "World History Encyclopedia: Battle of Thermopylae (300 Spartaner, 700 Thespier, 400 Thebaner am letzten Tag)"
+ ],
+ "voice": {
+  "engine": "chatterbox",
+  "reference": "piper:de_DE-thorsten-high",
+  "exaggeration": 0.7,
+  "cfgWeight": 0.5,
+  "effect": "epic",
+  "speed": 1.3,
+  "pauses": "none",
+  "seed": 480
+ },
+ "music": {
+  "seed": 480,
+  "key": "a"
+ },
+ "pronunciations": {
+  "300": "dreihundert",
+  "480": "vierhundertachtzig",
+  "Xerxes": "Xerxes",
+  "Herodot": "Herodot"
+ },
+ "scenes": [
+  {
+   "narration": "300 Spartaner gegen das größte Heer der Welt. Doch das ist nur die halbe Wahrheit.",
+   "visual": {
+    "type": "closeup",
+    "mood": "sunset",
+    "hook": {
+     "top": "NUR",
+     "main": "300?"
+    },
+    "characters": [
+     {
+      "kind": "soldier"
+     }
+    ],
+    "flags": [
+     "#c8102e"
+    ]
+   },
+   "emphasis": [
+    "halbe"
+   ]
+  },
+  {
+   "narration": "480 vor Christus. Perserkönig Xerxes marschiert auf Griechenland.",
+   "visual": {
+    "type": "map",
+    "map": {
+     "bounds": [
+      19,
+      34,
+      32,
+      43
+     ],
+     "title": "480 V. CHR.",
+     "markers": [
+      {
+       "lon": 22.53,
+       "lat": 38.8,
+       "label": "Thermopylen"
+      },
+      {
+       "lon": 26.4,
+       "lat": 40.2,
+       "label": "Hellespont"
+      }
+     ],
+     "route": [
+      [
+       26.4,
+       40.2
+      ],
+      [
+       24.5,
+       40.8
+      ],
+      [
+       22.9,
+       40.6
+      ],
+      [
+       22.53,
+       38.8
+      ]
+     ]
+    }
+   },
+   "emphasis": [
+    "Xerxes"
+   ]
+  },
+  {
+   "narration": "Herodot behauptet, sein Heer zähle über zwei Millionen Mann.",
+   "visual": {
+    "type": "document",
+    "text": "2.000.000",
+    "subtext": "Perser – laut Herodot (stark übertrieben)",
+    "mood": "gold"
+   },
+   "emphasis": [
+    "Millionen"
+   ]
+  },
+  {
+   "narration": "Am Engpass der Thermopylen wartet König Leonidas.",
+   "visual": {
+    "type": "closeup",
+    "mood": "dusk",
+    "characters": [
+     {
+      "kind": "king",
+      "facing": "left"
+     }
+    ]
+   },
+   "emphasis": [
+    "Leonidas"
+   ]
+  },
+  {
+   "narration": "Doch er ist nicht allein. Tausende andere Griechen kämpfen mit ihm.",
+   "visual": {
+    "type": "battle",
+    "mood": "sunset",
+    "characters": [
+     {
+      "kind": "soldier"
+     },
+     {
+      "kind": "sultan"
+     }
+    ]
+   },
+   "emphasis": [
+    "Tausende"
+   ]
+  },
+  {
+   "narration": "Zwei Tage lang hält der Pass jedem Angriff stand.",
+   "visual": {
+    "type": "battle",
+    "mood": "dusk",
+    "camera": "punchIn",
+    "characters": [
+     {
+      "kind": "soldier"
+     },
+     {
+      "kind": "sultan"
+     }
+    ]
+   },
+   "emphasis": [
+    "stand"
+   ]
+  },
+  {
+   "narration": "Dann verrät ein Grieche namens Ephialtes einen geheimen Bergpfad.",
+   "visual": {
+    "type": "closeup",
+    "mood": "night",
+    "characters": [
+     {
+      "kind": "peasant",
+      "facing": "left"
+     }
+    ]
+   },
+   "emphasis": [
+    "verrät"
+   ]
+  },
+  {
+   "narration": "Leonidas schickt die meisten fort und bleibt mit wenigen hundert Männern.",
+   "visual": {
+    "type": "closeup",
+    "mood": "sunset",
+    "characters": [
+     {
+      "kind": "king"
+     }
+    ],
+    "flags": [
+     "#c8102e"
+    ]
+   },
+   "emphasis": [
+    "bleibt"
+   ]
+  },
+  {
+   "narration": "Sie kämpfen bis zum letzten Mann.",
+   "visual": {
+    "type": "battle",
+    "mood": "blood",
+    "characters": [
+     {
+      "kind": "soldier"
+     },
+     {
+      "kind": "sultan"
+     }
+    ]
+   },
+   "emphasis": [
+    "letzten"
+   ]
+  },
+  {
+   "narration": "So wurden aus Tausenden Kämpfern die legendären 300.",
+   "visual": {
+    "type": "title",
+    "text": "300",
+    "subtext": "und Tausende mehr",
+    "mood": "sunset"
+   },
+   "emphasis": [
+    "300"
+   ]
+  }
+ ]
+}
