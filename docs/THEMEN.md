@@ -21,6 +21,9 @@ hier sind nur Aufhänger. Erledigte Themen abhaken (`[x]`) und Skript-ID dahinte
 - [x] Die Große Belagerung von Malta (1565) – `malta-1565`
 - [x] Die Schlacht bei Liegnitz (1241) – `liegnitz-1241`
 - [x] Die Schlacht von Stirling Bridge (1297) – `stirling-1297`
+- [x] Die Schlacht am Kahlenberg, Wien (1683) – `wien-1683`
+- [x] Jan Žižka, der blinde General (1424) – `zizka-1424`
+- [x] Die Thermopylen (480 v. Chr.) – `thermopylen-480`
 
 ## Mysterien & unglaubliche Ereignisse
 - [ ] **Die Tanzwut von Straßburg (1518)** – Menschen tanzen tagelang, die Stadt engagiert Musiker. *Szenen: village, map, document*
