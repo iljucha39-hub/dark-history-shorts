@@ -1,0 +1,235 @@
+{
+ "id": "lindisfarne-793",
+ "title": "Lindisfarne 793: Sie kamen aus dem Nichts",
+ "status": "draft",
+ "category": "Kriege & Schlachten",
+ "topic": "Der Wikingerüberfall auf Lindisfarne 793",
+ "description": "Sie kamen aus dem Meer, und niemand hatte je von ihnen gehört. #darkhistory #geschichte #wikinger #lindisfarne",
+ "hashtags": [
+  "darkhistory",
+  "geschichte",
+  "wikinger",
+  "lindisfarne",
+  "mittelalter"
+ ],
+ "sources": [
+  "Angelsächsische Chronik, Eintrag 793 (Blitze, feurige Drachen, Überfall auf Lindisfarne)",
+  "Alkuin, Brief an König Æthelred von Northumbrien (793): nie zuvor solcher Schrecken in Britannien",
+  "Symeon von Durham (12. Jh.): Mönche ertränkt oder verschleppt",
+  "Encyclopaedia Britannica: Lindisfarne raid",
+  "English Heritage: The Viking raid on Lindisfarne"
+ ],
+ "voice": {
+  "engine": "chatterbox",
+  "reference": "piper:de_DE-thorsten-high",
+  "exaggeration": 0.7,
+  "cfgWeight": 0.5,
+  "effect": "epic",
+  "speed": 1.3,
+  "pauses": "none",
+  "seed": 793
+ },
+ "music": {
+  "seed": 793,
+  "key": "a"
+ },
+ "pronunciations": {
+  "793": "siebenhundertdreiundneunzig"
+ },
+ "scenes": [
+  {
+   "narration": "Sie kamen aus dem Meer, und niemand hatte je von ihnen gehört.",
+   "visual": {
+    "type": "closeup",
+    "mood": "sunset",
+    "hook": {
+     "top": "AUS DEM",
+     "main": "NICHTS"
+    },
+    "characters": [
+     {
+      "kind": "viking"
+     }
+    ]
+   },
+   "emphasis": [
+    "Meer"
+   ]
+  },
+  {
+   "narration": "793. Lindisfarne, ein stilles Kloster an der Küste Englands.",
+   "visual": {
+    "type": "village",
+    "mood": "sunset",
+    "characters": [
+     {
+      "kind": "monk",
+      "action": "pray",
+      "x": 0.35
+     },
+     {
+      "kind": "monk",
+      "action": "walk",
+      "x": 0.6,
+      "travel": 0.15
+     }
+    ]
+   },
+   "emphasis": [
+    "Kloster"
+   ]
+  },
+  {
+   "narration": "Laut Chronik zucken vorher Blitze, und feurige Drachen fliegen über den Himmel.",
+   "visual": {
+    "type": "castle",
+    "mood": "storm",
+    "lightning": true
+   },
+   "emphasis": [
+    "Drachen"
+   ]
+  },
+  {
+   "narration": "Dann tauchen Schiffe am Horizont auf.",
+   "visual": {
+    "type": "sea",
+    "mood": "dusk"
+   },
+   "emphasis": [
+    "Schiffe"
+   ]
+  },
+  {
+   "narration": "Fremde Krieger springen an Land und stürmen das Kloster.",
+   "visual": {
+    "type": "village",
+    "mood": "fire",
+    "fire": true,
+    "camera": "punchIn",
+    "characters": [
+     {
+      "kind": "viking",
+      "action": "run",
+      "x": 0.05,
+      "travel": 0.45
+     },
+     {
+      "kind": "viking",
+      "action": "run",
+      "x": 0.2,
+      "travel": 0.45
+     }
+    ]
+   },
+   "emphasis": [
+    "stürmen"
+   ]
+  },
+  {
+   "narration": "Sie rauben Gold und Silber und töten Mönche.",
+   "visual": {
+    "type": "village",
+    "mood": "blood",
+    "fire": true,
+    "characters": [
+     {
+      "kind": "viking",
+      "action": "fight",
+      "x": 0.35
+     },
+     {
+      "kind": "monk",
+      "action": "cower",
+      "x": 0.62,
+      "facing": "left"
+     }
+    ]
+   },
+   "emphasis": [
+    "töten"
+   ]
+  },
+  {
+   "narration": "Laut einem Chronisten ertränken sie manche im Meer und verschleppen andere als Sklaven.",
+   "visual": {
+    "type": "sea",
+    "mood": "blood"
+   },
+   "emphasis": [
+    "Sklaven"
+   ]
+  },
+  {
+   "narration": "Ein Gelehrter schreibt: Nie zuvor gab es solchen Schrecken in Britannien.",
+   "visual": {
+    "type": "document",
+    "text": "NIE ZUVOR",
+    "subtext": "solcher Schrecken – Alkuin, 793",
+    "mood": "gold"
+   },
+   "emphasis": [
+    "Schrecken"
+   ]
+  },
+  {
+   "narration": "Es ist der Beginn der Wikingerzeit.",
+   "visual": {
+    "type": "map",
+    "map": {
+     "bounds": [
+      -6,
+      53.5,
+      8,
+      62
+     ],
+     "title": "WIKINGERZEIT",
+     "markers": [
+      {
+       "lon": -1.8,
+       "lat": 55.67,
+       "label": "Lindisfarne"
+      }
+     ],
+     "route": [
+      [
+       5.3,
+       60.4
+      ],
+      [
+       3,
+       58.8
+      ],
+      [
+       0.5,
+       57
+      ],
+      [
+       -1.8,
+       55.67
+      ]
+     ]
+    }
+   },
+   "emphasis": [
+    "Wikingerzeit"
+   ]
+  },
+  {
+   "narration": "Und alles begann mit Männern, die aus dem Meer kamen.",
+   "visual": {
+    "type": "closeup",
+    "mood": "sunset",
+    "characters": [
+     {
+      "kind": "viking",
+      "facing": "left"
+     }
+    ]
+   },
+   "emphasis": [
+    "Meer"
+   ]
+  }
+ ]
+}

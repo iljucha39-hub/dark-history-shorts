@@ -1,0 +1,247 @@
+{
+ "id": "hastings-1066",
+ "title": "Hastings 1066: Ein Pfeil ins Auge",
+ "status": "draft",
+ "category": "Kriege & Schlachten",
+ "topic": "Die Schlacht bei Hastings 1066",
+ "description": "Ein Pfeil ins Auge, und England gehörte einem Fremden. #darkhistory #geschichte #hastings #1066",
+ "hashtags": [
+  "darkhistory",
+  "geschichte",
+  "hastings",
+  "normannen",
+  "mittelalter"
+ ],
+ "sources": [
+  "Encyclopaedia Britannica: Battle of Hastings (14. Oktober 1066, Stamford Bridge, Schildwall, vorgetäuschte Flucht)",
+  "History Today: King Harold – Shot through the Eye and Who's to Blame? (Pfeil umstritten, Teppich von Bayeux restauriert)",
+  "Medievalists.net: The arrow in King Harold's eye",
+  "History News Network: How did King Harold die at the Battle of Hastings?"
+ ],
+ "voice": {
+  "engine": "chatterbox",
+  "reference": "piper:de_DE-thorsten-high",
+  "exaggeration": 0.7,
+  "cfgWeight": 0.5,
+  "effect": "epic",
+  "speed": 1.3,
+  "pauses": "none",
+  "seed": 1066
+ },
+ "music": {
+  "seed": 1066,
+  "key": "e"
+ },
+ "scenes": [
+  {
+   "narration": "Ein Pfeil ins Auge, und England gehörte einem Fremden.",
+   "visual": {
+    "type": "closeup",
+    "mood": "sunset",
+    "hook": {
+     "top": "EIN PFEIL",
+     "main": "INS AUGE"
+    },
+    "characters": [
+     {
+      "kind": "king"
+     }
+    ],
+    "flags": [
+     "#c8102e"
+    ]
+   },
+   "emphasis": [
+    "Pfeil",
+    "Fremden"
+   ]
+  },
+  {
+   "narration": "1066. König Harold hat gerade ein Wikingerheer im Norden vernichtet.",
+   "visual": {
+    "type": "battle",
+    "mood": "sunset",
+    "characters": [
+     {
+      "kind": "soldier"
+     },
+     {
+      "kind": "viking"
+     }
+    ]
+   },
+   "emphasis": [
+    "Wikingerheer"
+   ]
+  },
+  {
+   "narration": "Da landet im Süden Wilhelm von der Normandie.",
+   "visual": {
+    "type": "map",
+    "map": {
+     "bounds": [
+      -5,
+      48.5,
+      3,
+      55.5
+     ],
+     "title": "ENGLAND 1066",
+     "markers": [
+      {
+       "lon": 0.57,
+       "lat": 50.86,
+       "label": "Hastings"
+      },
+      {
+       "lon": -0.91,
+       "lat": 53.99,
+       "label": "Stamford Bridge"
+      }
+     ],
+     "route": [
+      [
+       -0.2,
+       49.3
+      ],
+      [
+       0.3,
+       50.2
+      ],
+      [
+       0.57,
+       50.86
+      ]
+     ]
+    }
+   },
+   "emphasis": [
+    "Wilhelm"
+   ]
+  },
+  {
+   "narration": "Harold hetzt sein erschöpftes Heer quer durch England.",
+   "visual": {
+    "type": "castle",
+    "mood": "dusk",
+    "characters": [
+     {
+      "kind": "soldier",
+      "action": "run",
+      "x": 0.05,
+      "travel": 0.5
+     },
+     {
+      "kind": "king",
+      "action": "run",
+      "x": 0.2,
+      "travel": 0.5
+     }
+    ]
+   },
+   "emphasis": [
+    "erschöpftes"
+   ]
+  },
+  {
+   "narration": "Bei Hastings bilden seine Männer eine Schildwand auf einem Hügel.",
+   "visual": {
+    "type": "battle",
+    "mood": "sunset",
+    "characters": [
+     {
+      "kind": "soldier"
+     },
+     {
+      "kind": "knight"
+     }
+    ]
+   },
+   "emphasis": [
+    "Schildwand"
+   ]
+  },
+  {
+   "narration": "Stundenlang prallen die Normannen daran ab.",
+   "visual": {
+    "type": "battle",
+    "mood": "dusk",
+    "camera": "punchIn",
+    "characters": [
+     {
+      "kind": "soldier"
+     },
+     {
+      "kind": "knight"
+     }
+    ]
+   },
+   "emphasis": [
+    "Stundenlang"
+   ]
+  },
+  {
+   "narration": "Dann fliehen die Normannen scheinbar. Die Engländer jagen hinterher. Eine Falle.",
+   "visual": {
+    "type": "battle",
+    "mood": "blood",
+    "characters": [
+     {
+      "kind": "soldier"
+     },
+     {
+      "kind": "knight"
+     }
+    ]
+   },
+   "emphasis": [
+    "Falle"
+   ]
+  },
+  {
+   "narration": "Am Abend fällt König Harold.",
+   "visual": {
+    "type": "closeup",
+    "mood": "blood",
+    "characters": [
+     {
+      "kind": "king",
+      "facing": "left"
+     }
+    ]
+   },
+   "emphasis": [
+    "fällt"
+   ]
+  },
+  {
+   "narration": "Angeblich traf ihn ein Pfeil ins Auge. Historiker streiten bis heute.",
+   "visual": {
+    "type": "document",
+    "text": "PFEIL?",
+    "subtext": "Teppich von Bayeux – später restauriert",
+    "mood": "gold"
+   },
+   "emphasis": [
+    "Pfeil"
+   ]
+  },
+  {
+   "narration": "Wilhelm wird König, und England gehörte einem Fremden.",
+   "visual": {
+    "type": "closeup",
+    "mood": "sunset",
+    "characters": [
+     {
+      "kind": "knight"
+     }
+    ],
+    "flags": [
+     "#e0b23a"
+    ]
+   },
+   "emphasis": [
+    "Fremden"
+   ]
+  }
+ ]
+}

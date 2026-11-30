@@ -1,0 +1,209 @@
+{
+ "id": "masada-73",
+ "title": "Masada: Die Römer fanden nur Tote",
+ "status": "draft",
+ "category": "Dunkle Kapitel",
+ "topic": "Die Belagerung von Masada 73/74 n. Chr.",
+ "description": "Die Römer stürmten die Festung und fanden nur Tote. #darkhistory #geschichte #masada #römer",
+ "hashtags": [
+  "darkhistory",
+  "geschichte",
+  "masada",
+  "römer",
+  "antike"
+ ],
+ "sources": [
+  "Flavius Josephus, Der Jüdische Krieg VII (960 Tote, 2 Frauen und 5 Kinder überleben, Rede des Eleazar, Losverfahren)",
+  "Encyclopaedia Britannica: Siege of Masada",
+  "Wikipedia: Siege of Masada (Rampe der Legio X Fretensis, Datierung 73/74, Zweifel an Josephus)",
+  "Biblical Archaeology Society: Questioning Masada (nur wenige Skelette gefunden, Ostraka mit Namen)"
+ ],
+ "voice": {
+  "engine": "chatterbox",
+  "reference": "piper:de_DE-thorsten-high",
+  "exaggeration": 0.7,
+  "cfgWeight": 0.5,
+  "effect": "epic",
+  "speed": 1.3,
+  "pauses": "none",
+  "seed": 73
+ },
+ "music": {
+  "seed": 73,
+  "key": "d"
+ },
+ "pronunciations": {
+  "73": "dreiundsiebzig",
+  "960": "neunhundertsechzig"
+ },
+ "scenes": [
+  {
+   "narration": "Die Römer stürmten die Festung und fanden nur Tote.",
+   "visual": {
+    "type": "closeup",
+    "mood": "sunset",
+    "hook": {
+     "top": "NUR",
+     "main": "TOTE"
+    },
+    "characters": [
+     {
+      "kind": "monk"
+     }
+    ]
+   },
+   "emphasis": [
+    "Tote"
+   ]
+  },
+  {
+   "narration": "73 nach Christus. Fast tausend Juden verschanzen sich auf dem Felsen Masada.",
+   "visual": {
+    "type": "castle",
+    "mood": "sunset",
+    "camera": "tiltUp"
+   },
+   "emphasis": [
+    "Masada"
+   ]
+  },
+  {
+   "narration": "Unten belagert sie eine ganze römische Legion.",
+   "visual": {
+    "type": "castle",
+    "mood": "dusk",
+    "characters": [
+     {
+      "kind": "soldier",
+      "action": "march",
+      "x": 0.1,
+      "travel": 0.3
+     },
+     {
+      "kind": "soldier",
+      "action": "march",
+      "x": 0.0,
+      "travel": 0.3,
+      "scale": 0.85
+     }
+    ]
+   },
+   "emphasis": [
+    "Legion"
+   ]
+  },
+  {
+   "narration": "Die Römer schütten eine gewaltige Rampe den Berg hinauf.",
+   "visual": {
+    "type": "castle",
+    "mood": "sunset",
+    "camera": "punchIn",
+    "characters": [
+     {
+      "kind": "soldier",
+      "action": "march",
+      "x": 0.2,
+      "travel": 0.25
+     }
+    ]
+   },
+   "emphasis": [
+    "Rampe"
+   ]
+  },
+  {
+   "narration": "Als die Mauer fällt, ist klar: Am Morgen kommen sie.",
+   "visual": {
+    "type": "closeup",
+    "mood": "fire",
+    "characters": [
+     {
+      "kind": "monk",
+      "facing": "left"
+     }
+    ]
+   },
+   "emphasis": [
+    "Morgen"
+   ]
+  },
+  {
+   "narration": "Ihr Anführer Eleazar hält eine letzte Rede.",
+   "visual": {
+    "type": "closeup",
+    "mood": "dusk",
+    "characters": [
+     {
+      "kind": "monk"
+     }
+    ]
+   },
+   "emphasis": [
+    "letzte"
+   ]
+  },
+  {
+   "narration": "Laut Josephus wählen sie den Tod statt der Sklaverei.",
+   "visual": {
+    "type": "document",
+    "text": "TOD",
+    "subtext": "statt Sklaverei – laut Josephus",
+    "mood": "blood"
+   },
+   "emphasis": [
+    "Tod"
+   ]
+  },
+  {
+   "narration": "Per Los bestimmen sie, wer die anderen tötet.",
+   "visual": {
+    "type": "document",
+    "text": "LOSE",
+    "subtext": "Tonscherben mit Namen – gefunden in Masada",
+    "mood": "gold"
+   },
+   "emphasis": [
+    "Los"
+   ]
+  },
+  {
+   "narration": "Nur zwei Frauen und fünf Kinder überleben in einem Versteck.",
+   "visual": {
+    "type": "dungeon",
+    "mood": "night",
+    "fire": true,
+    "characters": [
+     {
+      "kind": "peasant",
+      "action": "cower",
+      "x": 0.4,
+      "item": "none"
+     },
+     {
+      "kind": "peasant",
+      "action": "cower",
+      "x": 0.6,
+      "scale": 0.6,
+      "item": "none"
+     }
+    ]
+   },
+   "emphasis": [
+    "überleben"
+   ]
+  },
+  {
+   "narration": "Als die Römer am Morgen kamen, fanden sie 960 Tote.",
+   "visual": {
+    "type": "title",
+    "text": "960",
+    "subtext": "Tote – laut Josephus",
+    "mood": "blood"
+   },
+   "emphasis": [
+    "960",
+    "Tote"
+   ]
+  }
+ ]
+}
