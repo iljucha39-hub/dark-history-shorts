@@ -24,6 +24,9 @@ hier sind nur Aufhänger. Erledigte Themen abhaken (`[x]`) und Skript-ID dahinte
 - [x] Die Schlacht am Kahlenberg, Wien (1683) – `wien-1683`
 - [x] Jan Žižka, der blinde General (1424) – `zizka-1424`
 - [x] Die Thermopylen (480 v. Chr.) – `thermopylen-480`
+- [x] Masada (73 n. Chr.) – `masada-73`
+- [x] Hastings (1066) – `hastings-1066`
+- [x] Lindisfarne (793) – `lindisfarne-793`
 
 ## Mysterien & unglaubliche Ereignisse
 - [ ] **Die Tanzwut von Straßburg (1518)** – Menschen tanzen tagelang, die Stadt engagiert Musiker. *Szenen: village, map, document*
